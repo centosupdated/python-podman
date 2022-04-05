@@ -1,7 +1,7 @@
 Name: python-podman
 Epoch: 3
-Version: 3.2.1
-Release: 3%{?dist}
+Version: 4.0.0
+Release: 1%{?dist}
 Summary: RESTful API for Podman
 License: ASL 2.0
 URL: https://github.com/containers/podman-py
@@ -44,6 +44,10 @@ export PBR_VERSION="0.0.0"
 %doc README.md
 
 %changelog
+* Mon Feb 28 2022 Lokesh Mandvekar <lsm5@redhat.com> - 3:4.0.0-1
+- bump to v4.0.0
+- Related: #2000051
+
 * Fri Oct 01 2021 Jindrich Novy <jnovy@redhat.com> - 3:3.2.1-3
 - perform only sanity/installability tests for now
 - Related: #2000051
