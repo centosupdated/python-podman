@@ -1,5 +1,5 @@
 Name: python-podman
-Version: 3.2.1
+Version: 4.0.0
 Release: 1%{?dist}
 Summary: RESTful API for Podman
 License: ASL 2.0
@@ -49,7 +49,11 @@ Summary: %{summary}
 %{python3_sitelib}/podman-*/*
 
 %changelog
-* Wed Nov 10 2021 Jindrich Novy <jnovy@redhat.com> - 3.2.1-1
+* Mon Feb 28 2022 Lokesh Mandvekar <lsm5@redhat.com> - 4.0.0-1
+- bump to v4.0.0
+- Related: #2001445
+
+* Wed Sep 29 2021 Jindrich Novy <jnovy@redhat.com> - 3.2.1-4
 - do not depend on pyproject-rpm-macros - not present in RHEL8
 - Related: #2001445
 
