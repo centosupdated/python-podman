@@ -49,7 +49,7 @@ Summary: %{summary}
 %{python3_sitelib}/podman-*/*
 
 %changelog
-* Mon Feb 28 2022 Lokesh Mandvekar <lsm5@redhat.com> - 4.0.0-1
+* Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 4.0.0-1
 - bump to v4.0.0
 - Related: #2001445
 
