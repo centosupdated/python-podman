@@ -1,5 +1,5 @@
 Name: python-podman
-Version: 4.0.0
+Version: 4.2.0
 Release: 1%{?dist}
 Summary: RESTful API for Podman
 License: ASL 2.0
@@ -24,6 +24,7 @@ BuildRequires: python%{python3_pkgversion}-pyxdg
 BuildRequires: python%{python3_pkgversion}-requests
 BuildRequires: python%{python3_pkgversion}-setuptools
 BuildRequires: git-core
+BuildRequires: python%{python3_pkgversion}-sphinx
 Requires: python%{python3_pkgversion}-pyxdg
 Requires: python%{python3_pkgversion}-requests
 Provides: podman-py = %{version}-%{release}
@@ -49,6 +50,10 @@ Summary: %{summary}
 %{python3_sitelib}/podman-*/*
 
 %changelog
+* Thu Aug 11 2022 Jindrich Novy <jnovy@redhat.com> - 4.2.0-1
+- update to https://github.com/containers/podman-py/releases/tag/v4.2.0
+- Related: #2061390
+
 * Mon Feb 28 2022 Lokesh Mandvekar <lsm5@redhat.com> - 4.0.0-1
 - bump to v4.0.0
 - Related: #2001445
