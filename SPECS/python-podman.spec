@@ -1,5 +1,5 @@
 Name: python-podman
-Version: 4.0.0
+Version: 4.0.1
 Release: 1%{?dist}
 Summary: RESTful API for Podman
 License: ASL 2.0
@@ -49,6 +49,10 @@ Summary: %{summary}
 %{python3_sitelib}/podman-*/*
 
 %changelog
+* Fri Oct 07 2022 Jindrich Novy <jnovy@redhat.com> - 4.0.1-1
+- Add podman support to perform custom actions on unhealthy containers
+- Resolves: #2132361
+
 * Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 4.0.0-1
 - bump to v4.0.0
 - Related: #2001445
